@@ -1,0 +1,107 @@
+/* Página de Login */
+
+body {
+    font-family: Montserrat, sans-serif;
+    background: #ffffff;
+    color: #555;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 120px;
+    color: #1c3150;
+    margin-bottom: 25px;
+}
+
+form {
+    width: 380px;
+    margin: auto;
+    padding: 30px;
+    background: rgb(248, 253, 255);
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+label {
+    color: #1c3150;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #1c3150;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #1c3150;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button[type="submit"]:hover {
+    background: #2d4d78;
+}
+
+hr {
+    width: 380px;
+    margin: 30px auto;
+    border: 1px solid #ddd;
+}
+
+h3 {
+    text-align: center;
+    color: #1c3150;
+    margin-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a button[type="button"] {
+    width: 380px;
+    display: block;
+    margin: 10px auto;
+    padding: 12px;
+    border: 1px solid #1c3150;
+    border-radius: 8px;
+    background: white;
+    color: #1c3150;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+a button[type="button"]:hover {
+    background: #1c3150;
+    color: white;
+}
+
+p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+p a {
+    color: #1c3150;
+    font-weight: bold;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
